@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Adie's Portfolio</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='styles.css'>
+    <link rel="icon" type="image/x-icon" href="images/favicon.png">
+    <script src="https://kit.fontawesome.com/d3f62f5acd.js" crossorigin="anonymous"></script>
+    <script src='main.js'></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+            <a href="#"><img src="images/logo.png" class="logo"></a>
+                <ul id="sidemenu">
+                    <li> <a href="#header">Home</a></li>
+                    <li> <a href="#about">About</a></li>
+                    <li> <a href="#services">Services</a></li>
+                    <li> <a href="#portfolio">Portfolio</a></li>
+                    <li> <a href="#contact">Contact</a></li>
+               <i class="fa-solid fa-xmark" onclick="closemenu()"></i> 
+               </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Web Developer</p>
+                <h1>Hi, I'm <span>Adie</span><br>Emmanuel from Nigeria.</h1>
+            </div>
+        </div>
+    </div>
+    <button onclick="scrollToTop()" id="backToTopBtn" title="Go to top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!------------------ ABOUT ME  ------------------>
+     <div id="about">
+          <div class="container">
+               <div class="row">
+                    <div class="about-col-1">
+                         <img src="images/side.jpeg">
+                    </div>
+                
+               <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reprehenderit expedita eveniet sequi, ad ea nulla magni facere. Accusantium sequi, minus, nostrum iusto quis eaque sunt provident in, ratione consequatur accusamus.</p>
+                    
+                    <div class="tab-titles">
+                         <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                         <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                         <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                         <ul>
+                              <li><span>Graphic Design</span><br>Creating infographic content and vector design</li>
+                              <li><span>App Dev</span><br>Building mobile app for Android/iOS</li>
+                              <li><span>Web Design</span><br>Designing webpages and WebApp interfaces</li>
+                         </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                         <ul>
+                              <li><span>2024 - Current</span><br>Graphic Design, Odamsson Nig. Ltd.</li>
+                              <li><span>2023 - 2024</span><br>Team lead at Odamsson Nig. Ltd.</li>
+                              <li><span>2022 - 2023</span><br>Internship at Skye Computers</li>
+                         </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                         <ul>
+                              <li><span>2023</span><br>Graphic Designer at Odamsson</li>
+                              <li><span>2022</span><br>Diploma from Skye Computers </li>
+                              <li><span>2024</span><br>BSc from NSUK</li>
+                         </ul>
+                    </div>
+                    
+               </div>
+           </div>
+          </div>
+     </div>
+     <!-- ------------my services-------------------- -->
+     <div id="services">
+          <div class="container">
+               <h1 class="sub-title">My Services</h1>
+               <div class="services-list">
+                    <div>
+                         <i class="fa-solid fa-laptop-code"></i></i>
+                         <h2>Web Design</h2>
+                         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis delectus quidem tenetur nulla. At, error corrupti totam, nobis voluptates dolores quam quia debitis nisi, ipsa est atque sunt fuga! Totam aliquid quod deleniti molestias hic ut officiis dolorum reiciendis sit!</p>
+                         <a href="#">Learn more.</a>
+                    </div>
+                    <div>
+                         <i class ="fa-brands fa-app-store"></i>
+                         <h2>App Dev</h2>
+                         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis delectus quidem tenetur nulla. At, error corrupti totam, nobis voluptates dolores quam quia debitis nisi, ipsa est atque sunt fuga! Totam aliquid quod deleniti molestias hic ut officiis dolorum reiciendis sit!</p>
+                         <a href="#">Learn more.</a>
+                    </div>
+                    <div>
+                         <i class="fa-solid fa-crop-simple"></i>
+                         <h2>Graphic Design</h2>
+                         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis delectus quidem tenetur nulla. At, error corrupti totam, nobis voluptates dolores quam quia debitis nisi, ipsa est atque sunt fuga! Totam aliquid quod deleniti molestias hic ut officiis dolorum reiciendis sit!</p>
+                         <a href="#">Learn more.</a>
+                    </div>
+               </div>
+          </div>
+      </div>
+
+      <!-- -------------Portfolio--------------- -->
+       <div id="portfolio">
+          <div class="container">
+                <h1 class="sub-title">My Work</h1>
+                <div class="work-list">
+                    <div class="work">
+                         <img src="images/app development.png">
+                         <div class="layer">
+                              <h3>Trading App</h3>
+                              <p>The app allows you trade multiple pairs of your choice. Ranging from currencies to indices to crypto or synthetics</p>
+                              <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                         </div>
+                    </div>
+                    <div class="work">
+                         <img src="images/web development.png">
+                         <div class="layer">
+                              <h3>Web Design</h3>
+                              <p>Design responsive web pages to show on different screen sizes, and also on different web browsers and mobile devices </p>
+                              <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                         </div>
+                    </div>
+                    <div class="work">
+                         <img src="images/graphic_design.png">
+                         <div class="layer">
+                              <h3>Graphics</h3>
+                              <p>Makes designs that match the test of the client be it flyer design, banner, flex, complementary, and all forms of designs</p>
+                              <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                         </div>
+                    </div>
+               </div>
+               <a href="#" class="btn">See More</a>
+          </div>
+       </div>
+       
+       <!-- ----------------Contact--------------- -->
+       <div id="contact">
+          <div class="container">
+               <div class="row">
+                    <div class="contact-left">
+                         <h1 class="sub-title">Contact Me</h1>
+                         <P><i class="fa-solid fa-paper-plane"></i>adielinx@gmail.com</P>
+                         <p><i class="fa-solid fa-phone"></i>08147712121</p>
+                         <div class="social-icons">
+                              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                              <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                              <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                         </div>
+                         <a href="images/mycv.docx" download class="btn btn2">Download CV</a>
+                    </div>
+                    <div class="contact-right">
+                         <form name="submit-to-google-sheet">
+                              <input type="name" name="Name" placeholder="Your Name" required>
+                              <input type="email" name="Email" placeholder="Your Name" required>
+                              <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                              <button type="submit" class="btn btn2">Submit</button>
+
+                         </form>
+                         <span id="msg"></span>
+                    </div>
+               </div>
+          </div>
+          <div class="copyright">
+               <p>Copyright @ Adie. Made with <span><i class="fa-solid fa-heart"></span></i> by Fox Tech.</p>
+          </div>
+       </div>
+<script>
+// Show/hide the button when scrolling
+window.onscroll = function () {
+    const btn = document.getElementById("backToTopBtn");
+    if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        btn.style.display = "block";
+    } else {
+        btn.style.display = "none";
+    }
+};
+
+// Scroll to top smoothly
+function scrollToTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+}
+</script>  
+      
+<script>
+     var tablinks = document.getElementsByClassName("tab-links");
+     var tabcontents = document.getElementsByClassName("tab-contents");
+     function opentab (tabname){
+          for (tablink of tablinks){
+               tablink.classList.remove("active-link");
+        }  
+         for (tabcontent of tabcontents){
+               tabcontent.classList.remove("active-tab");
+        }  
+        event.currentTarget.classList.add("active-link")
+        document.getElementById(tabname).classList.add("active-tab")
+     }
+
+</script>
+<script>
+     var sidemenu = document.getElementById("sidemenu");
+
+     function openmenu(){
+          sidemenu.style.right = "0";
+     }
+     function closemenu(){
+          sidemenu.style.right = "-200px";
+     }
+
+</script>
+
+<script>
+     const scriptURL = 'https://script.google.com/macros/s/AKfycbwgBcMuuAeUYGwk6Rr_MClYyMdjA9L9hD_PSCeUh4zon1ZffgUAFNi113Xq5qAtGwg/exec'
+  
+     const form = document.forms['submit-to-google-sheet']
+
+     const msg = document.getElementById("msg");
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+          msg.innerHTML = "Message Sent Successfully"
+          setTimeout(function(){
+               msg.innerHTML = ""
+          },5000)
+          form.reset()
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+
+</body>
+</html>
